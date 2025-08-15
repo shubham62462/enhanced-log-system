@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "start": "concurrently \"npm run start --workspace=backend\" \"npm run start --workspace=frontend\""
+  }
+}
